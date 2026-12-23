@@ -207,6 +207,7 @@ set stripecolor ,yellow
 set numbercolor magenta
 set keycolor brightmagenta
 set functioncolor magenta
+set arrowcolor brightwhite,magenta
 
 
 ## Setup of syntax coloring.
